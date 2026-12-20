@@ -74,23 +74,23 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 
 | Login | Dashboard |
 |:---:|:---:|
-| <img src="docs/screenshots/01-login.png" alt="Login page" width="100%"> | <img src="docs/screenshots/02-dashboard.png" alt="Dashboard with stats, charts and follow-ups" width="100%"> |
+| <img src="docs/screenshots/login.png" alt="Login page" width="100%"> | <img src="docs/screenshots/dashboard.png" alt="Dashboard with stats, charts and follow-ups" width="100%"> |
 
 | Applications (list) | Applications (Kanban board) |
 |:---:|:---:|
-| <img src="docs/screenshots/03-applications-list.png" alt="Applications list with filters" width="100%"> | <img src="docs/screenshots/04-applications-board.png" alt="Kanban board" width="100%"> |
+| <img src="docs/screenshots/applications-list.png" alt="Applications list with filters" width="100%"> | <img src="docs/screenshots/applications-board.png" alt="Kanban board" width="100%"> |
 
 | Add / edit application | Application details + status timeline |
 |:---:|:---:|
-| <img src="docs/screenshots/05-add-application.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/06-application-details.png" alt="Application details with status history" width="100%"> |
+| <img src="docs/screenshots/add-application.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/application-details.png" alt="Application details with status history" width="100%"> |
 
 | Upcoming interviews | Profile |
 |:---:|:---:|
-| <img src="docs/screenshots/07-interviews.png" alt="Interviews page" width="100%"> | <img src="docs/screenshots/08-profile.png" alt="Profile page" width="100%"> |
+| <img src="docs/screenshots/interviews.png" alt="Interviews page" width="100%"> | <img src="docs/screenshots/profile.png" alt="Profile page" width="100%"> |
 
 | Mobile view |
 |:---:|
-| <img src="docs/screenshots/09-mobile.png" alt="Mobile layout" width="320"> |
+| <img src="docs/screenshots/mobile.png" alt="Mobile layout" width="320"> |
 
 ---
 
