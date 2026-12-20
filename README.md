@@ -78,11 +78,11 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 
 | Applications (list) | Applications (Kanban board) |
 |:---:|:---:|
-| <img src="docs/screenshots/applications-list.png" alt="Applications list with filters" width="100%"> | <img src="docs/screenshots/applications-board.png" alt="Kanban board" width="100%"> |
+| <img src="docs/screenshots/application.png" alt="Applications list with filters" width="100%"> | <img src="docs/screenshots/applications-board.png" alt="Kanban board" width="100%"> |
 
 | Add / edit application | Application details + status timeline |
 |:---:|:---:|
-| <img src="docs/screenshots/add-application.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/application-details.png" alt="Application details with status history" width="100%"> |
+| <img src="docs/screenshots/form.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/profile.png" alt="Application details with status history" width="100%"> |
 
 | Upcoming interviews | Profile |
 |:---:|:---:|
