@@ -18,7 +18,15 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 
 </div>
 
-> ▶️ **Demo video:** [Watch the 2–3 minute walkthrough](ADD-YOUR-DEMO-LINK-HERE)
+## 🌐 Live demo
+
+| | |
+|---|---|
+| **App** | https://YOUR-FRONTEND-URL |
+| **API health check** | https://jobtrack-mern-e1or.onrender.com/api/health |
+| **Demo login** | `demo@jobtrack.test` / `demo1234` |
+
+> The backend runs on Render's free tier, which sleeps after 15 minutes without traffic. The first request can take about a minute, so open the health link first and then the app.
 
 ---
 
@@ -35,8 +43,9 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 9. [Getting started](#-getting-started)
 10. [Testing](#-testing)
 11. [AI development experience](#-ai-development-experience)
-12. [Known limitations](#-known-limitations)
-13. [Future improvements](#-future-improvements)
+12. [Deployment](#-deployment)
+13. [Known limitations](#-known-limitations)
+14. [Future improvements](#-future-improvements)
 
 ---
 
@@ -70,27 +79,21 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 
 ## 📸 Screenshots
 
-> Add your own images to `docs/screenshots/` using the file names below.
-
 | Login | Dashboard |
 |:---:|:---:|
 | <img src="docs/screenshots/login.png" alt="Login page" width="100%"> | <img src="docs/screenshots/dashboard.png" alt="Dashboard with stats, charts and follow-ups" width="100%"> |
 
-| Applications (list) | Applications (Kanban board) |
-|:---:|:---:|
-| <img src="docs/screenshots/application.png" alt="Applications list with filters" width="100%"> | <img src="docs/screenshots/applications-board.png" alt="Kanban board" width="100%"> |
+| Applications (list) |
+|:---:|
+| <img src="docs/screenshots/application.png" alt="Applications list with filters" width="100%"> |
 
 | Add / edit application | Application details + status timeline |
 |:---:|:---:|
-| <img src="docs/screenshots/form.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/profile.png" alt="Application details with status history" width="100%"> |
+| <img src="docs/screenshots/form.png" alt="Add application form" width="100%"> | <img src="docs/screenshots/details.png" alt="Application details with status history" width="100%"> |
 
 | Upcoming interviews | Profile |
 |:---:|:---:|
 | <img src="docs/screenshots/interviews.png" alt="Interviews page" width="100%"> | <img src="docs/screenshots/profile.png" alt="Profile page" width="100%"> |
-
-| Mobile view |
-|:---:|
-| <img src="docs/screenshots/mobile.png" alt="Mobile layout" width="320"> |
 
 ---
 
@@ -535,6 +538,18 @@ Also checked that the tests really test something: I temporarily broke the passw
 
 ---
 
+## ☁️ Deployment
+
+| Part | Service |
+|---|---|
+| Database | MongoDB Atlas (free M0 cluster) |
+| Backend API | Render web service (root `backend`, build `npm install`, start `npm start`) |
+| Frontend | Render static site (root `frontend`, build `npm install && npm run build`, publish `dist`, rewrite `/*` to `/index.html`) |
+
+The backend needs `NODE_ENV`, `MONGO_URI`, `JWT_SECRET`, `JWT_EXPIRES_IN` and `CLIENT_URL`. The frontend needs `VITE_API_URL`. Secrets are set in the Render dashboard and are never committed.
+
+---
+
 ## ⚠️ Known limitations
 
 - The JWT is stored in `localStorage`, which is exposed to XSS. An httpOnly cookie would be safer.
@@ -542,6 +557,7 @@ Also checked that the tests really test something: I temporarily broke the passw
 - No rate limiting or security headers (helmet) on the API.
 - Automated tests cover the auth API only. Jobs, dashboard and the frontend are tested manually with [docs/TESTING.md](docs/TESTING.md).
 - Follow-up reminders appear inside the app only. There are no email or push notifications.
+- The free hosting plan puts the API to sleep after 15 minutes of inactivity, so the first request after a pause is slow.
 - Salary is free text, so it cannot be sorted or summed.
 - Interview times use the browser's timezone, and application dates use UTC.
 
@@ -553,7 +569,6 @@ Also checked that the tests really test something: I temporarily broke the passw
 - Email or push notifications for due follow-ups, and calendar (.ics) export for interviews.
 - CSV import and export of applications.
 - Resume and document attachments per application.
-- Deployment (Render or Railway for the API, Vercel or Netlify for the UI, MongoDB Atlas).
 
 ---
 
