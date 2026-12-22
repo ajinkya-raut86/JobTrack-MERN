@@ -8,7 +8,7 @@ export const clearToken = () => localStorage.removeItem(TOKEN_KEY);
 const api = axios.create({
   baseURL: import.meta.env.VITE_API_URL || '/api',
   headers: { 'Content-Type': 'application/json' },
-  timeout: 15000,
+  timeout: 60000,
 });
 
 // Attach the JWT to every request.
