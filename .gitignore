@@ -24,3 +24,6 @@ Thumbs.db
 
 # Coverage
 coverage/
+
+# VS Code local history
+.history/
