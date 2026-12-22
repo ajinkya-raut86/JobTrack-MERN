@@ -22,7 +22,7 @@ A full-stack **MERN** job application tracker with a live dashboard, Kanban boar
 
 | | |
 |---|---|
-| **App** | https://jobtrack-mern-e1or.onrender.com |
+| **App** | https://jobtrack-mern-1-mx9v.onrender.com |
 | **API health check** | https://jobtrack-mern-e1or.onrender.com/api/health |
 | **Demo login** | `demo@jobtrack.test` / `demo1234` |
 
